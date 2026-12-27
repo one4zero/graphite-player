@@ -1,0 +1,3 @@
+# CRT внутри exe: на чужом ПК не нужны библиотеки Visual C++.
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
